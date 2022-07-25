@@ -1,3 +1,4 @@
+# 数据上报topic
 /device/{deviceId}/report
 > {
     "deviceId": "123",
@@ -14,7 +15,7 @@
 
 
 ***
-
+# 设备属性读取Topic
 /device/{deviceId}/read
 > {
     "deviceId":"123",
@@ -23,7 +24,7 @@
 }
 
 ***
-
+# 设备属性读取回复Topic
 /device/{deviceId}/read/reply
 > {
     "deviceId":"123",
@@ -32,7 +33,7 @@
 }
 
 ***
-
+# 设备属性配置Topic
 /device/{deviceId}/write
 > {
 "time":"20220712 01:02:03", //毫秒时间戳
@@ -42,7 +43,7 @@
 }
 
 ***
-
+# 设备功能调用Topic
 /device/{deviceId}/funtion
 > {
 "time":"20220712 01:02:03", //毫秒时间戳
